@@ -39,7 +39,10 @@ I authored the **Load Shedding middleware** for [Fiber](https://github.com/gofib
 
 <img src="./assets/vcs.svg" alt="Dittofi VCS: branch lanes, a pull request with a three-way merge conflict, and a content-hashed release tag" width="100%" />
 
-At **Dittofi** (UK no-code app builder) I led the design of a **Git-style version control system for visual apps**:
+<img src="./assets/dittofi-behzad.png" alt="Behzad Khokher, Senior Software Engineer at Dittofi" width="120" align="left" />
+
+At [**Dittofi**](https://www.dittofi.com) (UK no-code app builder), where I was a **Senior Software Engineer** on the core team, I led the design of a **Git-style version control system for visual apps**:
+<br clear="left" />
 
 - **Branches and pull requests** over app components, with **3-way merge** and conflict tracking per component field (base / existing / incoming)
 - **Release tags with content hashes**, and **async long-running operations** for merges and releases
@@ -56,12 +59,27 @@ I also moved code generation onto **AWS Step Functions + Lambda** (build times *
 | Role | Highlights |
 |---|---|
 | **Alfred** · Software Engineer · *Jul 2026 – now* | Provider integrations (Fibre Cafe, Vodafone), One Touch Switch via Dotsco, Step Functions customer journeys with event-driven KCI updates |
-| **Careem** · Software Engineer · *Feb – Jun 2026* | Production Go services for **Falcon**, Careem's micro-mobility data pipeline; mentored juniors on idiomatic Go and Clean Architecture |
-| **Dittofi** · Golang Engineer · *Oct 2024 – May 2025* | No-code VCS; DDD migration; Step Functions + Lambda codegen (~70% faster builds); query tuning with Performance Insights; validation and rule engines for generated code; Next.js deploys on ECS with service discovery and Caddy |
+| [**Careem**](https://www.careem.com) · Software Engineer · *Feb – Jun 2026* | Production Go services for **Falcon**, Careem's micro-mobility data pipeline; mentored juniors on idiomatic Go and Clean Architecture |
+| [**Dittofi**](https://www.dittofi.com) · Senior Software Engineer (Go) · *Oct 2024 – May 2025* | No-code VCS; DDD migration; Step Functions + Lambda codegen (~70% faster builds); query tuning with Performance Insights; validation and rule engines for generated code; Next.js deploys on ECS with service discovery and Caddy |
 | **Devryx (Enxsys)** · Golang Engineer · *May 2023 – Oct 2024, May – Dec 2025* | Go APIs with GoFiber and Clean Architecture for fintech and e-commerce; Stripe integration (webhooks, idempotency); legacy refactors |
-| **GoFiber** · Open source · *Jan 2024 – now* | Contributor and org member; authored `contrib/loadshed` |
+| [**GoFiber**](https://github.com/gofiber) · Open source · *Jan 2024 – now* | Org member; authored `contrib/loadshed`; merged a CORS feature into Fiber core |
 
 <sub>BSCS, FAST-NUCES (2019 – 2023)</sub>
+
+<br />
+
+## Open source
+
+| Merged | Pull request |
+|---|---|
+| Jan 2024 | [**gofiber/contrib #899**](https://github.com/gofiber/contrib/pull/899): Loadshed middleware, proportional request rejection based on probabilistic CPU load |
+| Mar 2024 | [**gofiber/fiber #2908**](https://github.com/gofiber/fiber/pull/2908): CORS middleware support for `Access-Control-Allow-Private-Network` (Fiber core) |
+
+<br />
+
+## Activity
+
+<img src="./assets/activity.svg" alt="GitHub contribution heatmap and contributions per year, 2023 to 2026" width="100%" />
 
 <br />
 
