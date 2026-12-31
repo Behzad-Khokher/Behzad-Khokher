@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-labelledby="t d">
+  <title id="t">Version control for a no-code platform</title>
+  <desc id="d">Branch lanes for production, release, staging and a feature branch. A pull request from the feature branch merges into staging with a three-way conflict resolved per component field (base, existing, incoming). Staging is cut to a release with a content-hashed tag, then promoted to production.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B17"/>
+      <stop offset="1" stop-color="#0B1A2D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8FA3BF"/>
+    </marker>
+    <clipPath id="frame"><rect width="1000" height="480" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .lane-label { font-size: 12px; font-weight: 700; letter-spacing: 0.4px; }
+    .flow { stroke-dasharray: 4 6; animation: flow 1.6s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20; } }
+    .blink { animation: blink 2s ease-in-out infinite; }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @media (prefers-reduced-motion: reduce) { .flow, .blink { animation: none; } }
+  </style>
+
+  <g clip-path="url(#frame)" class="sans">
+    <rect width="1000" height="480" fill="url(#bg)"/>
+    <rect width="1000" height="3" fill="url(#accent)"/>
+
+    <text x="40" y="50" font-size="20" font-weight="700" fill="#F2F6FC">Git for a no-code platform <tspan fill="#9C86FF" font-weight="600">· Dittofi VCS</tspan></text>
+    <text x="40" y="74" font-size="13" fill="#8798B0">Branches, pull requests and 3-way merges over visual app components, not text files.</text>
+
+    <!-- lane labels -->
+    <g class="lane-label">
+      <text x="40" y="139" fill="#7CF3A0">production</text>
+      <text x="40" y="214" fill="#FFC56E">release</text>
+      <text x="40" y="289" fill="#5FD4EE">staging</text>
+      <text x="40" y="364" fill="#B8A8FF">feature/*</text>
+    </g>
+
+    <!-- lane lines -->
+    <g stroke-width="2.5" stroke-linecap="round">
+      <line x1="150" y1="135" x2="690" y2="135" stroke="#7CF3A0" stroke-opacity="0.45"/>
+      <line x1="150" y1="210" x2="540" y2="210" stroke="#FFB547" stroke-opacity="0.45"/>
+      <line x1="150" y1="285" x2="690" y2="285" stroke="#00ADD8" stroke-opacity="0.45"/>
+      <line x1="320" y1="360" x2="400" y2="360" stroke="#9C86FF" stroke-opacity="0.6"/>
+    </g>
+
+    <!-- branch / merge curves -->
+    <g fill="none" stroke-width="2.5" stroke-linecap="round">
+      <!-- feature branches off staging -->
+      <path d="M 270 285 C 300 285, 300 360, 330 360" stroke="#9C86FF" stroke-opacity="0.8"/>
+      <!-- PR merge into staging -->
+      <path d="M 390 360 C 425 360, 425 285, 455 285" stroke="#9C86FF" class="flow"/>
+      <!-- staging cut to release -->
+      <path d="M 455 285 C 490 285, 490 210, 520 210" stroke="#FFB547" stroke-opacity="0.85"/>
+      <!-- release promoted to production -->
+      <path d="M 520 210 L 520 146" stroke="#7CF3A0" stroke-opacity="0.85" marker-end="url(#arr)"/>
+    </g>
+
+    <!-- commits -->
+    <g stroke="#0B1426" stroke-width="3">
+      <circle cx="200" cy="135" r="8" fill="#7CF3A0"/>
+      <circle cx="330" cy="135" r="8" fill="#7CF3A0"/>
+      <circle cx="520" cy="135" r="10" fill="#7CF3A0"/>
+
+      <circle cx="230" cy="210" r="8" fill="#FFB547"/>
+      <circle cx="520" cy="210" r="10" fill="#FFB547"/>
+
+      <circle cx="190" cy="285" r="8" fill="#00ADD8"/>
+      <circle cx="270" cy="285" r="8" fill="#00ADD8"/>
+      <circle cx="600" cy="285" r="8" fill="#00ADD8"/>
+
+      <circle cx="330" cy="360" r="8" fill="#9C86FF"/>
+      <circle cx="390" cy="360" r="8" fill="#9C86FF"/>
+    </g>
+    <!-- merge commit with conflict marker -->
+    <circle cx="455" cy="285" r="15" fill="#FFB547" fill-opacity="0.15" class="blink"/>
+    <circle cx="455" cy="285" r="9" fill="#00ADD8" stroke="#FFB547" stroke-width="3"/>
+
+    <!-- labels on graph -->
+    <text x="360" y="392" text-anchor="middle" font-size="11" fill="#B8A8FF" class="mono">PR #42 · 3-way merge</text>
+    <text x="455" y="318" text-anchor="middle" font-size="11" font-weight="600" fill="#FFC56E">conflict → resolved</text>
+    <text x="532" y="178" font-size="11" fill="#7CF3A0" class="mono">promote</text>
+
+    <!-- release tag -->
+    <g transform="translate(546,196)">
+      <path d="M 0 14 L 12 0 L 140 0 Q 146 0 146 6 L 146 22 Q 146 28 140 28 L 12 28 Z" fill="#FFB547" fill-opacity="0.12" stroke="#FFB547" stroke-opacity="0.7"/>
+      <circle cx="14" cy="14" r="3" fill="#FFB547"/>
+      <text x="24" y="18" font-size="11" fill="#FFD9A0" class="mono">v1.4 · hash 9f2c1a</text>
+    </g>
+
+    <!-- async ops note -->
+    <g transform="translate(150,412)">
+      <rect width="540" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.03" stroke="#1E3350"/>
+      <text x="14" y="22" font-size="12" fill="#8FA3BF">merge, release and publish run as <tspan fill="#C9D4E3" font-weight="600">async long-running operations</tspan> with progress</text>
+    </g>
+
+    <!-- conflict panel -->
+    <g transform="translate(716,104)">
+      <rect width="252" height="342" rx="12" fill="#0A1322" stroke="#FFB547" stroke-opacity="0.45"/>
+      <text x="16" y="28" font-size="13" font-weight="700" fill="#FFC56E">3-way conflict</text>
+      <text x="236" y="28" text-anchor="end" font-size="10" fill="#5C6F8A" class="mono">per field</text>
+      <text x="16" y="50" font-size="11" fill="#8FA3BF" class="mono">CheckoutButton.label</text>
+      <line x1="16" y1="62" x2="236" y2="62" stroke="#1E3350"/>
+
+      <!-- base -->
+      <text x="16" y="86" font-size="10" font-weight="700" fill="#7D8FA8" letter-spacing="0.8">BASE</text>
+      <rect x="16" y="94" width="220" height="32" rx="6" fill="#FFFFFF" fill-opacity="0.04" stroke="#2A4462"/>
+      <text x="28" y="115" font-size="12" fill="#A9B8CC" class="mono">"Submit"</text>
+
+      <!-- existing -->
+      <text x="16" y="148" font-size="10" font-weight="700" fill="#5FD4EE" letter-spacing="0.8">EXISTING <tspan fill="#5C6F8A" font-weight="400" letter-spacing="0">· staging</tspan></text>
+      <rect x="16" y="156" width="220" height="32" rx="6" fill="#00ADD8" fill-opacity="0.08" stroke="#00ADD8" stroke-opacity="0.5"/>
+      <text x="28" y="177" font-size="12" fill="#BFEFFB" class="mono">"Place order"</text>
+
+      <!-- incoming -->
+      <text x="16" y="210" font-size="10" font-weight="700" fill="#B8A8FF" letter-spacing="0.8">INCOMING <tspan fill="#5C6F8A" font-weight="400" letter-spacing="0">· feature/checkout</tspan></text>
+      <rect x="16" y="218" width="220" height="32" rx="6" fill="#7C5CFF" fill-opacity="0.12" stroke="#9C86FF" stroke-opacity="0.7"/>
+      <text x="28" y="239" font-size="12" fill="#DAD2FF" class="mono">"Confirm &amp; pay"</text>
+      <circle cx="218" cy="234" r="8" fill="#7CF3A0"/>
+      <path d="M 214 234 L 217 237 L 222 231" fill="none" stroke="#0A1322" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <line x1="16" y1="268" x2="236" y2="268" stroke="#1E3350"/>
+      <text x="16" y="290" font-size="11" fill="#8FA3BF">Each changed field keeps all three</text>
+      <text x="16" y="306" font-size="11" fill="#8FA3BF">values, so conflicts are tracked and</text>
+      <text x="16" y="322" font-size="11" fill="#8FA3BF">resolved field by field.</text>
+    </g>
+
+    <text x="960" y="466" text-anchor="end" font-size="10" fill="#4F6380">illustrative values</text>
+    <text x="40" y="466" font-size="10" fill="#4F6380" class="mono">+ two-way GitHub sync · HMAC-verified webhooks</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="479" rx="16" fill="none" stroke="#1E3350"/>
+</svg>

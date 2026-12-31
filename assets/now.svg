@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="t d">
+  <title id="t">Now: Software Engineer at Alfred</title>
+  <desc id="d">Software Engineer at Alfred, a UK broadband platform, since July 2026. Building provider integrations (Fibre Cafe, Vodafone), the Ofcom-mandated One Touch Switch integration via Dotsco, and AWS Step Functions customer journeys with event-driven KCI updates.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B17"/>
+      <stop offset="1" stop-color="#0B1A2D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.12" cy="0.3" r="0.4">
+      <stop offset="0" stop-color="#00ADD8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00ADD8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="240" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .h { font-size: 14px; font-weight: 700; fill: #E6EEF8; }
+    .s { font-size: 11.5px; fill: #8FA3BF; }
+    .ring { animation: ring 2.2s ease-out infinite; transform-origin: 52px 52px; transform-box: view-box; }
+    @keyframes ring { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(2.6); opacity: 0; } }
+    .tick { stroke-dasharray: 3 5; animation: tick 1.4s linear infinite; }
+    @keyframes tick { to { stroke-dashoffset: -16; } }
+    @media (prefers-reduced-motion: reduce) { .ring, .tick { animation: none; } }
+  </style>
+
+  <g clip-path="url(#frame)" class="sans">
+    <rect width="1000" height="240" fill="url(#bg)"/>
+    <rect width="1000" height="240" fill="url(#glow)"/>
+    <rect width="1000" height="3" fill="url(#accent)"/>
+
+    <!-- status -->
+    <circle cx="52" cy="52" r="6" fill="#7CF3A0" class="ring"/>
+    <circle cx="52" cy="52" r="6" fill="#7CF3A0"/>
+    <text x="68" y="57" font-size="12" font-weight="800" fill="#7CF3A0" letter-spacing="1.4">NOW</text>
+    <text x="40" y="96" font-size="24" font-weight="800" fill="#F2F6FC" letter-spacing="-0.4">Software Engineer <tspan fill="#00ADD8">@ Alfred</tspan></text>
+    <text x="40" y="122" font-size="13" fill="#8798B0">UK broadband platform · remote (UK) · since Jul 2026</text>
+    <g class="mono" font-size="11" fill="#5C6F8A">
+      <text x="40" y="200">Go · AWS Step Functions · event-driven</text>
+    </g>
+
+    <!-- three focus cards -->
+    <g transform="translate(400,34)">
+      <rect width="176" height="174" rx="12" fill="#00ADD8" fill-opacity="0.06" stroke="#00ADD8" stroke-opacity="0.4"/>
+      <g transform="translate(18,20)" fill="none" stroke="#5FE0FF" stroke-width="2" stroke-linecap="round">
+        <circle cx="6" cy="6" r="5"/><circle cx="6" cy="26" r="5"/><circle cx="34" cy="16" r="6"/>
+        <path d="M11 7 L28 14 M11 25 L28 18"/>
+      </g>
+      <text x="18" y="80" class="h">Provider</text>
+      <text x="18" y="98" class="h">integrations</text>
+      <text x="18" y="128" class="s">Integration layer to UK</text>
+      <text x="18" y="145" class="s">providers incl. Fibre Cafe</text>
+      <text x="18" y="162" class="s">and Vodafone</text>
+    </g>
+
+    <g transform="translate(592,34)">
+      <rect width="176" height="174" rx="12" fill="#7CF3A0" fill-opacity="0.05" stroke="#7CF3A0" stroke-opacity="0.4"/>
+      <g transform="translate(18,20)" fill="none" stroke="#7CF3A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 10 H32 L26 4 M38 24 H8 L14 30"/>
+      </g>
+      <text x="18" y="80" class="h">One Touch Switch</text>
+      <text x="18" y="98" class="s" style="fill:#7CF3A0">Ofcom-mandated</text>
+      <text x="18" y="128" class="s">Switching integration</text>
+      <text x="18" y="145" class="s">via Dotsco, so customers</text>
+      <text x="18" y="162" class="s">switch provider in one step</text>
+    </g>
+
+    <g transform="translate(784,34)">
+      <rect width="176" height="174" rx="12" fill="#7C5CFF" fill-opacity="0.08" stroke="#9C86FF" stroke-opacity="0.5"/>
+      <g transform="translate(18,18)" fill="none" stroke="#B8A8FF" stroke-width="2" stroke-linecap="round">
+        <rect x="0" y="0" width="12" height="10" rx="2"/><rect x="26" y="0" width="12" height="10" rx="2"/><rect x="13" y="24" width="12" height="10" rx="2"/>
+        <path d="M12 5 H26 M32 10 V17 H19 V24" class="tick"/>
+      </g>
+      <text x="18" y="80" class="h">Customer journeys</text>
+      <text x="18" y="98" class="s" style="fill:#B8A8FF">AWS Step Functions</text>
+      <text x="18" y="128" class="s">Orchestrated workflows +</text>
+      <text x="18" y="145" class="s">KCI updates that keep</text>
+      <text x="18" y="162" class="s">customers informed, async</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="239" rx="16" fill="none" stroke="#1E3350"/>
+</svg>

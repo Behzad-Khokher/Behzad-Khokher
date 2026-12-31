@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="t d">
+  <title id="t">Career timeline</title>
+  <desc id="d">Devryx (Enxsys) May 2023 to Oct 2024, Dittofi Oct 2024 to May 2025, Devryx again May to Dec 2025, Careem Feb to Jun 2026, Alfred Jul 2026 to now. GoFiber open source since Jan 2024.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B17"/>
+      <stop offset="1" stop-color="#0B1A2D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <linearGradient id="oss" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ADD8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#00ADD8" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="alfred" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ADD8"/>
+      <stop offset="1" stop-color="#5FE0FF"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <clipPath id="frame"><rect width="1000" height="320" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .co { font-size: 13px; font-weight: 700; }
+    .dt { font-size: 10.5px; font-weight: 600; }
+    .ds { font-size: 11px; fill: #7D8FA8; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+
+  <g clip-path="url(#frame)" class="sans">
+    <rect width="1000" height="320" fill="url(#bg)"/>
+    <rect width="1000" height="3" fill="url(#accent)"/>
+    <text x="40" y="46" font-size="20" font-weight="700" fill="#F2F6FC">Experience <tspan fill="#00ADD8" font-weight="600">· 2023 → now</tspan></text>
+    <text x="40" y="70" font-size="13" fill="#8798B0">~4 years of production Go on the backend, alongside open source.</text>
+
+    <!-- year gridlines: x = 60 + (t - 2023.25) * 234.67 -->
+    <g stroke="#1C2E47" stroke-width="1">
+      <line x1="236" y1="88" x2="236" y2="272"/>
+      <line x1="470.7" y1="88" x2="470.7" y2="272"/>
+      <line x1="705.3" y1="88" x2="705.3" y2="272"/>
+    </g>
+
+    <!-- companies -->
+    <!-- Devryx #1 -->
+    <text x="246" y="128" text-anchor="middle" class="co" fill="#9DB7FF">Devryx <tspan font-weight="500" fill="#62789A">(Enxsys)</tspan></text>
+    <rect x="80" y="140" width="330" height="28" rx="8" fill="#5B8CFF" fill-opacity="0.22" stroke="#5B8CFF" stroke-opacity="0.6"/>
+    <text x="246" y="158" text-anchor="middle" class="dt" fill="#C8D6FF">May 2023 – Oct 2024</text>
+    <text x="246" y="188" text-anchor="middle" class="ds">Go APIs · GoFiber · Stripe</text>
+
+    <!-- Dittofi -->
+    <text x="480" y="128" text-anchor="middle" class="co" fill="#B8A8FF">Dittofi</text>
+    <rect x="414" y="140" width="133" height="28" rx="8" fill="#7C5CFF" fill-opacity="0.28" stroke="#9C86FF" stroke-opacity="0.8"/>
+    <text x="480" y="158" text-anchor="middle" class="dt" fill="#E2DBFF">Oct 2024 – May 2025</text>
+    <text x="480" y="188" text-anchor="middle" class="ds">VCS · DDD · Step Functions</text>
+
+    <!-- Devryx #2 -->
+    <text x="617" y="128" text-anchor="middle" class="co" fill="#9DB7FF">Devryx</text>
+    <rect x="551" y="140" width="133" height="28" rx="8" fill="#5B8CFF" fill-opacity="0.22" stroke="#5B8CFF" stroke-opacity="0.6"/>
+    <text x="617" y="158" text-anchor="middle" class="dt" fill="#C8D6FF">May – Dec 2025</text>
+    <text x="617" y="188" text-anchor="middle" class="ds">Go APIs</text>
+
+    <!-- Careem -->
+    <text x="764" y="128" text-anchor="middle" class="co" fill="#6FE3A0">Careem</text>
+    <rect x="725" y="140" width="78" height="28" rx="8" fill="#2BBF6A" fill-opacity="0.22" stroke="#3DDC84" stroke-opacity="0.7"/>
+    <text x="764" y="158" text-anchor="middle" class="dt" fill="#CFF7DE">Feb – Jun 26</text>
+    <text x="764" y="188" text-anchor="middle" class="ds">Falcon pipeline</text>
+
+    <!-- Alfred (current) -->
+    <rect x="823" y="140" width="117" height="28" rx="8" fill="#00ADD8" filter="url(#glow)" class="pulse"/>
+    <rect x="823" y="140" width="117" height="28" rx="8" fill="url(#alfred)"/>
+    <text x="881" y="158" text-anchor="middle" class="dt" fill="#04202A">Jul 2026 → now</text>
+    <text x="866" y="128" text-anchor="middle" class="co" fill="#E6F7FC">Alfred</text>
+    <rect x="895" y="116" width="36" height="16" rx="8" fill="#7CF3A0" fill-opacity="0.15" stroke="#7CF3A0" stroke-opacity="0.7"/>
+    <text x="913" y="128" text-anchor="middle" font-size="9" font-weight="800" fill="#7CF3A0" letter-spacing="0.8">NOW</text>
+    <text x="881" y="188" text-anchor="middle" class="ds" style="fill:#9FD8E8">UK broadband</text>
+
+    <!-- open source lane -->
+    <text x="236" y="222" font-size="11" font-weight="700" fill="#5FD4EE" letter-spacing="0.6">OPEN SOURCE</text>
+    <rect x="236" y="230" width="704" height="10" rx="5" fill="url(#oss)"/>
+    <circle cx="236" cy="235" r="7" fill="#0B1426" stroke="#00ADD8" stroke-width="3"/>
+    <text x="340" y="222" font-size="11" fill="#9FB3C8">GoFiber contributor → <tspan fill="#E6F7FC" font-weight="600">gofiber org member</tspan> · authored the <tspan class="mono" fill="#5FE0FF">loadshed</tspan> middleware</text>
+    <text x="236" y="258" text-anchor="middle" font-size="10" fill="#5C6F8A">Jan 2024</text>
+
+    <!-- axis -->
+    <line x1="60" y1="272" x2="940" y2="272" stroke="#3A5272" stroke-width="1.5"/>
+    <g font-size="12" fill="#7D8FA8" class="mono" text-anchor="middle">
+      <text x="236" y="292">2024</text>
+      <text x="470.7" y="292">2025</text>
+      <text x="705.3" y="292">2026</text>
+      <text x="940" y="292" text-anchor="end" fill="#5FE0FF">now</text>
+    </g>
+    <text x="60" y="292" font-size="12" fill="#7D8FA8" class="mono">2023</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="319" rx="16" fill="none" stroke="#1E3350"/>
+</svg>
