@@ -10,7 +10,7 @@
 
 <br />
 
-I build **backend systems in Go**: integrations, workflow orchestration and services that stay up when traffic doesn't behave. About 4 years of production Go, a member of the **GoFiber** org, and the author of Fiber's **load-shedding middleware**. Next, I'm heading toward **systems research**: distributed systems, serverless and load management.
+I build **backend systems in Go**: integrations, workflow orchestration and services that stay up when traffic doesn't behave. About 4 years of production Go, a member of the **GoFiber** org, and the author of Fiber's **load-shedding middleware**. I'm most interested in **distributed systems, serverless and load management**.
 
 <br />
 
@@ -128,7 +128,6 @@ I also moved code generation onto **AWS Step Functions + Lambda** (build times *
 - **Distributed systems:** consistency, coordination and graceful degradation under partial failure
 - **Systems for ML:** scheduling and serving infrastructure for ML workloads
 
-I'm working toward a funded master's / PhD in systems. If you research in these areas, I'd love to talk.
 
 <br />
 
