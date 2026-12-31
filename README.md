@@ -39,16 +39,18 @@ I authored the **Load Shedding middleware** for [Fiber](https://github.com/gofib
 
 <img src="./assets/vcs.svg" alt="Dittofi VCS: branch lanes, a pull request with a three-way merge conflict, and a content-hashed release tag" width="100%" />
 
-<img src="./assets/dittofi-behzad.png" alt="Behzad Khokher, Senior Software Engineer at Dittofi" width="120" align="left" />
-
 At [**Dittofi**](https://www.dittofi.com) (UK no-code app builder), where I was a **Senior Software Engineer** on the core team, I led the design of a **Git-style version control system for visual apps**:
-<br clear="left" />
 
 - **Branches and pull requests** over app components, with **3-way merge** and conflict tracking per component field (base / existing / incoming)
 - **Release tags with content hashes**, and **async long-running operations** for merges and releases
 - **Two-way GitHub sync** using HMAC-verified webhooks
 
 I also moved code generation onto **AWS Step Functions + Lambda** (build times **~70% faster** with parallel execution) and migrated the monolithic Go backend to **DDD + Clean Architecture**.
+
+<p align="center">
+  <img src="./assets/dittofi-team.jpg" alt="The Dittofi team, including Behzad Khokher, Sr Software Engineer" width="620" /><br />
+  <sub>The Dittofi team, as shown on <a href="https://www.dittofi.com">dittofi.com</a> (that's me, bottom left)</sub>
+</p>
 
 <br />
 
